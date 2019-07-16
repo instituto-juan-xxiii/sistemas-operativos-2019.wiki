@@ -5,7 +5,13 @@ Cualquier persona con una cuenta de GitHub puede colaborar. Así que en primer l
 
 ### Editar una página
 Al visualizar cualquier página, habiendo iniciado sesión en github, podrás ver un botón para editar.
-El editor visual te permitirá modificar el contenido de las páginas de la Wiki. Verás que los distintos botones del editor, escriben una serie de códigos. Estos códigos responden al lenguake Markdown que se utiliza para maquetar el contenido de las wikis, readmes, pull requests y en general, de cualquier contenido escrito y pensado para ser visualizado en la plataforma GitHub.
+
+![Botón editar](https://github.com/instituto-juan-xxiii/sistemas-operativos-2019/blob/master/imagenes/home/img1-editar.png)
+
+Al clickearlo podrás ver un editor visual que te permitirá modificar el contenido de las páginas de la Wiki. Verás que los distintos botones del editor escriben una serie de códigos. Estos códigos responden al lenguake Markdown que se utiliza para maquetar el contenido de las wikis, readmes, pull requests y en general, de cualquier contenido escrito y pensado para ser visualizado en la plataforma GitHub.
+
+
+![Editor](https://github.com/instituto-juan-xxiii/sistemas-operativos-2019/blob/master/imagenes/home/img2-editor.png)
 
 #### El lenguaje markdown
 Podrás encontrar un tutorial completo en español del lenguaje [aquí](https://github.com/luong-komorebi/Markdown-Tutorial/blob/master/Translation:Spanish.md)
