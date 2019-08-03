@@ -4,4 +4,4 @@
   * [Instalación de Windows Server 2019](./Instalación-de-SO:-Windows-2019)
   * [Instalación de Red Hat Enterprise Linux 9](./Instalación-de-SO:-RHEL-9)
 * [Instalación de un Servidor Web](./Instalación-de-un-Servidor-Web)
-  * [Instalación de IIS por GUI en Windows Server](./Servidor-Web-en-Windows-Server-con-GUI:-IIS)
+  * [Servidor Web en Windows Server con GUI: IIS](./Servidor-Web-en-Windows-Server-con-GUI:-IIS)
