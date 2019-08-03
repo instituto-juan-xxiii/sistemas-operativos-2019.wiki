@@ -20,12 +20,12 @@ En esta sección instalaremos un **Servidor Web** en _Windows Server 2019_.
 
 
 
-## IIS & GUI
+## 1. IIS & GUI
 Para poder montar un **servidor web**, *Windows Server* dispone de una característica/funcionalidad nativa llamada Internet Information Services (IIS), la cual cubriremos en el presente tutorial.
 Lo instalaremos mediante la interfaz gráfica del programa **"Administrador del Servidor"** de _Windows_.
 
 
-## Instalación Paso a Paso 
+## 2. Instalación Paso a Paso 
 
 ### Paso 1: Abrir la app de Administrador del Servidor
 Icono del programa:  
@@ -69,7 +69,7 @@ Simplemente hacemos click en instalar y esperamos.
 Una vez finalizada la instalación, el **servidor web** ya es completamente _funcional_.
 
 
-## Información Adicional
+## 3. Información Adicional
 
 ### Prueba de Funcionamiento
 Si escribimos "localhost" en el navegador, deberíamos visualizar la página de bienvenida de IIS del servidor.   
