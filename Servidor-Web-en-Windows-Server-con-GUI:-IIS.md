@@ -11,7 +11,7 @@ En esta sección instalaremos un **Servidor Web** en _Windows Server 2019_.
 
 
 ## IIS & GUI
-Para poder montar un **servidor web**, Windows Server dispone de una característica/funcionalidad nativa llamada Internet Information Services (IIS), la cual cubriremos en el presente tutorial.
+Para poder montar un **servidor web**, *Windows Server* dispone de una característica/funcionalidad nativa llamada Internet Information Services (IIS), la cual cubriremos en el presente tutorial.
 Lo instalaremos mediante la interfaz gráfica del programa **"Administrador del Servidor"** de _Windows_.
 
 
