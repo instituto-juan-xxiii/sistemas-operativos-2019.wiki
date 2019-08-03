@@ -77,7 +77,7 @@ Si escribimos "localhost" en el navegador, deberíamos visualizar la página de 
 
 ### Ruta del Servidor Web
 La ruta de archivos del servidor es la siguiente:      
-C:\inetpub\wwwroot    
+C:\inetpub\wwwroot  
 ![Ruta de servidor](https://i.imgur.com/QM0yoqj.png)     
 Allí podremos comenzar a colocar los archivos del sitio web que realicemos. Normalmente iniciamos con un index.html.
 ![Página de prueba](https://i.imgur.com/iIwoNOK.png)
