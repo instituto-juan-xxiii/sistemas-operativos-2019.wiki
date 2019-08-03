@@ -1,3 +1,4 @@
+Índice de la Wiki
 * [Inicio](./home)
 * [Instalación de Sistemas Operativos para servidores](./Instalación-de-Sistemas-Operativos-para-servidores)
   * [Configuración de VirtualBox](./Instalación-de-SO:-Configuración-de-Virtual-Box)
