@@ -15,4 +15,4 @@
 ### Por interfaz gráfica
 ## Instalación de un servidor web IIS
 ### Por linea de comandos
-### [Por interfaz gráfica](./Servidor-Web-en-Windows-Server-con-GUI:-IIS)
+### [Por interfaz gráfica](./Instalación-de-un-servidor-web-IIS)
