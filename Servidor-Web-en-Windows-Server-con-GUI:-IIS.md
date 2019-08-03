@@ -4,7 +4,7 @@ En esta sección instalaremos un **Servidor Web** en _Windows Server 2019_.
 ## Índice
 1. [IIS & GUI](https://github.com/instituto-juan-xxiii/sistemas-operativos-2019/wiki/Servidor-Web-en-Windows-Server-con-GUI:-IIS#iis--gui)
 2. [Instalación Paso a Paso](https://github.com/instituto-juan-xxiii/sistemas-operativos-2019/wiki/Servidor-Web-en-Windows-Server-con-GUI:-IIS#instalaci%C3%B3n-paso-a-paso)<br>
-    2.1 [Paso 1: Abrir la app de Administrador del Servidor](https://github.com/instituto-juan-xxiii/sistemas-operativos-2019/wiki/Servidor-Web-en-Windows-Server-con-GUI:-IIS#paso-1-abrir-la-app-de-administrador-del-servidor)
+    2.1 [Paso 1: Abrir la app de Administrador del Servidor](https://github.com/instituto-juan-xxiii/sistemas-operativos-2019/wiki/Servidor-Web-en-Windows-Server-con-GUI:-IIS#paso-1-abrir-la-app-de-administrador-del-servidor)  
     2.2 [Paso 2: Agregar una Característica al Servidor](https://github.com/instituto-juan-xxiii/sistemas-operativos-2019/wiki/Servidor-Web-en-Windows-Server-con-GUI:-IIS#paso-2-agregar-una-caracter%C3%ADstica-al-servidor)
 
 
