@@ -5,8 +5,9 @@ Ya dentro de la pagina selecciona el sistema operativo en el cual que vas a virt
 ## Una vez abierto el instalador
 Nos encontraremos con las siguientes pantallas, en las cuales le daremos a siguiente:
 ![](https://raw.githubusercontent.com/instituto-juan-xxiii/sistemas-operativos-2019/master/imagenes/Intalacion%20VirtualBox/INS-VB-1.png)
-(Imagen 2)
-(Imagen 3)
+![](https://raw.githubusercontent.com/instituto-juan-xxiii/sistemas-operativos-2019/master/imagenes/Intalacion%20VirtualBox/INS-VB-2.png)
+![](https://raw.githubusercontent.com/instituto-juan-xxiii/sistemas-operativos-2019/master/imagenes/Intalacion%20VirtualBox/INS-VB-3.png)
+
 En esta pantalla puedes seleccionar que no te cree un icono en el escritorio si lo deseas, el resto de las opciones (Como que cree la entrada en el menu inicio y que asocie las extenciones de archivo) las recomendamos que las dejen activadas.
 (Imagen 4)
 Se que puede alarmante esta pentalla pero lo unico que nos pregunta si queremos instalar los drivers de red. Esto le decimos que si ya que de esta forma podremos acceder a internet desde nuestra maquina virtual.
