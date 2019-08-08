@@ -3,13 +3,12 @@
 ### Características generales
 ### Versiones / Ediciones / Licencias disponibles
 ### Usos típicos:
-Los usuarios de Windows suelen emplear este Sistema Operativo para:
-
-                                  *Jugar
-                                  *Trabajar
-                                  *Aprender
-                                  *Estudiar
-
+### Los usuarios de Windows suelen emplear este Sistema Operativo para:### 
+                                  > Jugar
+                                  > Trabajar
+                                  > Aprender
+                                  > Estudiar
+                                  > A
 ## Instalación básica paso a paso
 ### Con interfaz gráfica
 ### Solo terminal
