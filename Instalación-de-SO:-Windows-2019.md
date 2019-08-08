@@ -2,7 +2,10 @@
 ## Sobre el sistema operativo
 ### Características generales
 ### Versiones / Ediciones / Licencias disponibles
-### Usos típicos
+### Usos típicos:
+Los usuarios de Windows suelen emplear este Sistema Operativo para:
+*Jugar
+*
 ## Instalación básica paso a paso
 ### Con interfaz gráfica
 ### Solo terminal
