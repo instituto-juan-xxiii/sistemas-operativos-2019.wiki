@@ -5,7 +5,10 @@
 ### Usos típicos:
 **Los usuarios de Windows suelen emplear este Sistema Operativo para:**
                                   
-                                  > Jugar
+                                  > Jugar: 
+                                         Los usuarios ,comúnmente, suelen emplear este sistema operativo para jugar. Un 
+                                         ejemplo gráfico que prueba esto sería:
+![Porcentaje de personas que emplean distintos Sistemas Operativos](https://i.blogs.es/b2c5c5/os/1366_2000.jpg)   
                                   > Trabajar
                                   > Aprender
                                   > Estudiar
