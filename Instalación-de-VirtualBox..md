@@ -24,4 +24,5 @@ Se que puede alarmante esta pentalla pero lo unico que nos pregunta si queremos 
 ![](https://raw.githubusercontent.com/instituto-juan-xxiii/sistemas-operativos-2019/master/imagenes/Intalacion%20VirtualBox/INS-VB-7.png)
 
 Aqui es cuando se completa la instalacion de VirtualBox. Si queremos iniciar el programa cuando salimos del instalador le dejamos el tilde activado, si no lo desactivado.
+
 Y ahora lo unico que queda es instalar Windows(Falta link) o Linux(Falta link) en la maquina virtual.
