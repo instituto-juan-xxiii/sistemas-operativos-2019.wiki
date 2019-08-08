@@ -4,7 +4,7 @@ La verdad es que muy simple, solo tienes que buscar VirtualBox en google y encon
 Ya dentro de la pagina selecciona el sistema operativo en el cual que vas a virtualizar. En nuestro tutorial estaremos usando Windows como el sistema operativo en donde virutalizaremos, descargaremos la version de Windows.
 ## Una vez abierto el instalador
 Nos encontraremos con las siguientes pantallas, en las cuales le daremos a siguiente:
-(Imagen 1)
+![](https://raw.githubusercontent.com/instituto-juan-xxiii/sistemas-operativos-2019/master/imagenes/Intalacion%20VirtualBox/INS-VB-1.png)
 (Imagen 2)
 (Imagen 3)
 En esta pantalla puedes seleccionar que no te cree un icono en el escritorio si lo deseas, el resto de las opciones (Como que cree la entrada en el menu inicio y que asocie las extenciones de archivo) las recomendamos que las dejen activadas.
