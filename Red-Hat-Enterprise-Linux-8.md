@@ -1,5 +1,6 @@
-#Red Hat Enterprise Linux
-## Generalidades
+# Red Hat Enterprise Linux 8
+## Sobre el sistema operativo
+### Características generales
 
 RedHat incorpora el ambiente gráfico llamado "Anaconda", el cuál es reconocido por ser diseñado con una facilidad de uso para todo tipo de usuarios, incluso principiantes.
 Se incluye la tipografía UTF-8 ISO 8859-1 para el alfabeto latino.
@@ -28,7 +29,10 @@ __Requisitos de RHEL Linux:__
 * Memoria: 512 MB mínimo.
 * Espacio en disco: 5 GB como mínimo para base de RHEL + 25 GB de espacio libre por distribución/canal.
 
-## Usos típicos 
+### Versiones / Ediciones / Licencias disponibles
+(Completar)
+
+### Usos típicos 
 
  Rhel es considerado como el mejor sistema operativo para servidores web. Es más utilizado para servidores de correo electrónico y servidores web. Es una alternativa excelente si se quiere usar PHP,Perl, Python, Ruby o MySQL. 
 
@@ -44,8 +48,8 @@ __Requisitos de RHEL Linux:__
 
  A la hora de instalarlo, si el precio es un factor decisivo, es común creer que, en principio, Rhel sea la solución más económica por tratarse de un software de código abierto. Sin embargo, en la práctica puede ser todo lo contrario, especialmente como consecuencia de los costes de asistencia técnica. Según la distribución, los servicios de especialistas que tengan los conocimientos técnicos necesarios pueden ser muy costosos. 
 
-
-# ¿Como creo y configuro una nueva maquina virutal?
+# Instalación básica paso a paso
+## ¿Como creo y configuro una nueva maquina virutal?
 
 Estoy muy simple, una ves abierto VirtualBox:
 
