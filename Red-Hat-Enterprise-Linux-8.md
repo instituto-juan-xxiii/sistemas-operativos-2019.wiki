@@ -48,8 +48,8 @@ __Requisitos de RHEL Linux:__
 
  A la hora de instalarlo, si el precio es un factor decisivo, es común creer que, en principio, Rhel sea la solución más económica por tratarse de un software de código abierto. Sin embargo, en la práctica puede ser todo lo contrario, especialmente como consecuencia de los costes de asistencia técnica. Según la distribución, los servicios de especialistas que tengan los conocimientos técnicos necesarios pueden ser muy costosos. 
 
-# Instalación básica paso a paso
-## ¿Como creo y configuro una nueva maquina virutal?
+## Instalación básica paso a paso
+### ¿Como creo y configuro una nueva maquina virutal?
 
 Estoy muy simple, una ves abierto VirtualBox:
 
@@ -107,7 +107,7 @@ Seleccionamos el disco y luego el boton seleccionar. Una vez hecho esto, el menu
 
 Si vemos nuestro disco es que lo hemos configurado bien, solo queda darle aceptar y luego ya podemos darle a iniciar para que arranque nuestra maquina virtual. 
 
-# Inicie la maquina virtual ¿Como instalo RedHat?
+### Inicie la maquina virtual ¿Como instalo RedHat?
 Es bastante facil de hacer esto, ya que una vez que le dimos a inicar nos aparecera la siguiente pantalla:
 
 (Imagen 14)
@@ -170,3 +170,30 @@ El "Crear usuario" lo que hace es que crea un usuario estandart, para que cualqu
 
 Cuando se nos complete la isntalacion, el boton de reiniciar pasara azul. PERO ANTES de darle, hay que retirar el disco, dando en el menu de maquina y expuslandolo. Una vez hecho esto, ya le damos a reiniciar y estaremos ya en RedHat
 
+### Instalación con interfaz gráfica
+(Completar)
+### Instalación solo terminal
+(Completar)
+## Particionado manual
+(Completar)
+## Configurar fecha, hora y zona horaria
+### Durante la instalación
+(Completar)
+### Por linea de comandos
+(Completar)
+### Por interfaz gráfica
+(Completar)
+## Configurar red y hostname
+### Durante la instalación
+(Completar)
+### Por linea de comandos
+(Completar)
+### Por interfaz gráfica
+(Completar)
+## Instalación de un servidor web Apache
+### Durante la instalación
+(Completar)
+### Por linea de comandos
+(Completar)
+### Por interfaz gráfica
+(Completar)
