@@ -1,3 +1,33 @@
+#Red Hat Enterprise Linux
+## Generalidades
+
+RedHat incorpora el ambiente gráfico llamado "Anaconda", el cuál es reconocido por ser diseñado con una facilidad de uso para todo tipo de usuarios, incluso principiantes.
+Se incluye la tipografía UTF-8 ISO 8859-1 para el alfabeto latino.
+Desde la versión 8.0 se incluye el entorno de escritorio gráfico "Bluecurve".
+RHEL incorporta una herramienta, llamada "Lokkit", la cuál permite configurar las capacidades del Firewall.
+Las actualizaciones de RHEL y las nuevas versiones suelen tardar entre 18 y 24 meses en presentarse, aunque este tiempo está dedicado y justificado, debido al valor de cada actualización en cuanto a mejoras, soporte, formación y certificación, lo cuál se traducen en servicios de valor añadido.
+Enfocado mayormente a grandes emprendimientos empresariales, grandes sistemas de aplicaciones, centros de datos, o sistemas complejos específicos.
+
+__Ventajas:__
+* Incorpora un ambiente gráfico con una interfaz de uso sencilla, como lo es Anaconda, para el manejo del sistema por parte de toda clase de usuarios, ya sean experimentados o no.
+* Admite la mayoría de las arquitecturas de hardware y demuestran compatibilidad con las distintas versiones.
+* Ciclo de vida de Soporte y Actualizaciones duradero en el tiempo, por períodos que van entre los 7 y 10 años.
+* Incorpora herramientas de gestión en una estructura modular, flexible y sólida, con el fin de ofrecer un mayor control y escalabilidad.
+* Amplia gama de complementos y herramientas que mejoran la disponibilidad de infraestructura y aplicaciones.
+* Demostrado el performance para el caso de empresas y aplicaciones que requieran de sistemas de alto rendimiento y gran tamaño.
+* Funciones eficientes para gestión de energías enfocado a centros de datos y virtualización integrada que permite un control más detallado de los recursos informáticos.
+
+__Desventajas:__
+* Para acceder a un soporte completo y adecuado del sistema integral, así también como de las distintas herramientas y aplicaciones, es necesario acceder a un régimen de servicios pagos o suscripción.
+* Carece de algunas características debido a problemas de patentes o Copyright.
+* El Soporte al formato NTFS no está incluído por defecto, aunque puede instalarse libremente en cualquier momento si es requerido.
+* Costo en mantenimiento de seguridad y actualizaciones si no se cuenta con el soporte completo.
+
+__Requisitos de RHEL Linux:__
+* Procesador: AMD/Intel - equivalente a Pentium 4 en adelante.
+* Memoria: 512 MB mínimo.
+* Espacio en disco: 5 GB como mínimo para base de RHEL + 25 GB de espacio libre por distribución/canal.
+
 # ¿Como creo y configuro una nueva maquina virutal?
 Estoy muy simple, una ves abierto VirtualBox:
 
