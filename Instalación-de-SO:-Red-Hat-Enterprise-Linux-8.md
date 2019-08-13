@@ -130,7 +130,7 @@ Aqui vemos como se divide en forma de columnas las configuraciones, la columna d
 
 Aqui podemos seleccionar que configuracion de entorno tenemos y que software adicional se le puede instalar a el entorno que hemos seleccionado (Este adicional nos permite a futuro configurar los servicios que el servidor va a dar). 
 
-(Imagen 17)
+![](https://raw.githubusercontent.com/instituto-juan-xxiii/sistemas-operativos-2019/master/imagenes/Configuracion%20e%20instalacion%20de%20RedHat%20en%20Windows%20Server/INS-VB-RH-17.png)
 
 Continuando con las columnas, podemos ver la columna de sistema, en el cual podemos ver el destino de la instalaación:
 
@@ -138,7 +138,7 @@ Continuando con las columnas, podemos ver la columna de sistema, en el cual pode
 
 Aqui es recomendable realizar la configuración de almacenamiento personalizada, dejando el sistema operativo en una particion y los datos por otro (Y obviamente configurando las distintas particiones necesarias para que Linux funcione, como ejemplo la particion swap).
 
-(Imagen 17)
+![](https://raw.githubusercontent.com/instituto-juan-xxiii/sistemas-operativos-2019/master/imagenes/Configuracion%20e%20instalacion%20de%20RedHat%20en%20Windows%20Server/INS-VB-RH-17.png)
 
 Siguiendo en la columna de sistema, tenemos KDUMP, el cual es un volcado de memoria que se realizaria en forma automatica en caso que el kernel falle, luego la configuracion de red (Que en este caso y de forma general en servidores de red  es por cable y las maquinas virtuales son por cable ya que se emula la conexion). La politica de seguridad: 
 
