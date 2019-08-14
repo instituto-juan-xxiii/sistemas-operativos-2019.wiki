@@ -193,7 +193,7 @@ Y la consola devolverá el valor:<br/>
 Sun May 26 17:27:00 CET 2007<br/>
 El comando hwclock (utilizado para cambiar el reloj de la BIOS) utiliza los mismos parámetros:<br/>
 hwclock --set --date=“Año-Mes-Dia Hora:Minutos”<br/>
-**Zona Horaria**
+**Zona Horaria**<br/>
 Lo primero que se debe hacer para cambiar la zona horaria es acceder a la consola de forma privilegiada con el comando su – posicionarse en el fichero zoneinfo utilizando el comando cd /usr/share/zoneinfo y escribir el comando tzselect.<br/>
 Al introducirlo, aparecerá un menú con los océanos o continentes disponibles para seleccionar zona horaria.<br/>
 Al seleccionar uno de estos con el numero correspondiente, otro menú aparecerá con cada país de ese continente u océano; y al seleccionar el país aparecería otro menú con la región.<br/>
