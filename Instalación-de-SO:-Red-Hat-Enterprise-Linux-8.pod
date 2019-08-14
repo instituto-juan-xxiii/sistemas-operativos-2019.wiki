@@ -180,8 +180,8 @@ Cuando se nos complete la isntalacion, el boton de reiniciar pasara azul. PERO A
 ### Durante la instalación
 (Completar)
 ### Por linea de comandos
-==Cambiar Fecha==
-Para cambiar la hora del sistema se utiliza el comando date. Se debe tener en cuenta que al reiniciar el Sistema la hora automáticamente se sincronizara con la hora del BIOS. Si se desea, se puede utilizar el comando hwclock para modificar la hora del BIOS <br>
+=Cambiar Fecha=
+Para cambiar la hora del sistema se utiliza el comando date. Se debe tener en cuenta que al reiniciar el Sistema la hora automáticamente se sincronizara con la hora del BIOS. Si se desea, se puede utilizar el comando hwclock para modificar la hora del BIOS
 Para hacer todas estas operaciones hay que ingresar como root en la consola, por lo tanto lo primero que se tendrá que hacer es ingresar el comando su - 
 Una práctica recomendable es borrar primero el fichero /etc/adjtime, para eliminar completamente la configuración horaria antes de modificarla. Esto no trae ningún problema grave, ya que el fichero se crea automáticamente al configurar la hora y fecha
 Para configurar la fecha se utilizará el comando:
