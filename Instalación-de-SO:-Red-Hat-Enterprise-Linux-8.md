@@ -181,20 +181,20 @@ Cuando se nos complete la isntalacion, el boton de reiniciar pasara azul. PERO A
 (Completar)
 ### Por linea de comandos
 **Cambiar Fecha**<br/>
-Para cambiar la hora del sistema se utiliza el comando date. Se debe tener en cuenta que al reiniciar el Sistema la hora automáticamente se sincronizara con la hora del BIOS. Si se desea, se puede utilizar el comando hwclock para modificar la hora del BIOS.<br/>
-Para hacer todas estas operaciones hay que ingresar como root en la consola, por lo tanto lo primero que se tendrá que hacer es ingresar el comando su -<br/>
-Una práctica recomendable es borrar primero el fichero /etc/adjtime, para eliminar completamente la configuración horaria antes de modificarla. Esto no trae ningún problema grave, ya que el fichero se crea automáticamente al configurar la hora y fecha.<br/>
+Para cambiar la hora del sistema se utiliza el comando date. Se debe tener en cuenta que al reiniciar el Sistema la hora automáticamente se sincronizara con la hora del BIOS. Si se desea, se puede utilizar el comando _hwclock_ para modificar la hora del BIOS.<br/>
+Para hacer todas estas operaciones hay que ingresar como root en la consola, por lo tanto lo primero que se tendrá que hacer es ingresar el comando _su -_<br/>
+Una práctica recomendable es borrar primero el fichero _/etc/adjtime_, para eliminar completamente la configuración horaria antes de modificarla. Esto no trae ningún problema grave, ya que el fichero se crea automáticamente al configurar la hora y fecha.<br/>
 Para configurar la fecha se utilizará el comando:<br/>
-date –set “Año-Mes-Dia Hora:Minutos”<br/>
+_date –set “Año-Mes-Dia Hora:Minutos”_<br/>
 Donde las palabras en cursivas se refieren al valor de la fecha y hora que se desea ingresar.<br/>
 Por ejemplo, para configurar la fecha 26 de mayo de 2019 y la hora 20:07 (u 8:07 pm), el comando es:<br/>
-date –set “2019-05-26 20:07”<br/>
+_date –set “2019-05-26 20:07”_<br/>
 Y la consola devolverá el valor:<br/>
-Sun May 26 17:27:00 CET 2007<br/>
+_Sun May 26 17:27:00 CET 2007_<br/>
 El comando hwclock (utilizado para cambiar el reloj de la BIOS) utiliza los mismos parámetros:<br/>
-hwclock --set --date=“Año-Mes-Dia Hora:Minutos”<br/>
+_hwclock --set --date=“Año-Mes-Dia Hora:Minutos”_<br/>
 **Zona Horaria**<br/>
-Lo primero que se debe hacer para cambiar la zona horaria es acceder a la consola de forma privilegiada con el comando su – posicionarse en el fichero zoneinfo utilizando el comando cd /usr/share/zoneinfo y escribir el comando tzselect.<br/>
+Lo primero que se debe hacer para cambiar la zona horaria es acceder a la consola de forma privilegiada con el comando su – posicionarse en el fichero zoneinfo utilizando el comando _cd /usr/share/zoneinfo_ y escribir el comando _tzselect_.<br/>
 Al introducirlo, aparecerá un menú con los océanos o continentes disponibles para seleccionar zona horaria.<br/>
 Al seleccionar uno de estos con el numero correspondiente, otro menú aparecerá con cada país de ese continente u océano; y al seleccionar el país aparecería otro menú con la región.<br/>
 Una vez que este proceso este terminado, se mostrara en consola la hora configurada de la zona horaria que se elegio. Si es correcta se ingresa 1, si no se ingresa 2 y se vuelve a intentar.<br/>
