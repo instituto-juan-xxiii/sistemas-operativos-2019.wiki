@@ -22,6 +22,11 @@
 ## Particionado manual
 ## Configurar fecha, hora y zona horaria
 ### Por linea de comandos
+
+ Para la configuración de lo que lleva Fecha y Hora y Zona Horaria se debe ingresar a la consola donde se ejecuta el comando Sconfig.cmd, al pulsar Enter se despliegan una lista de opciones donde al ingresar el 9 te abrirá una ventana donde se puede modificar la Fecha y Hora, Zona Horaria y también aplicar sus cambios.
+
+![](https://www.solvetic.com/uploads/monthly_09_2017/tutorials-9832-0-76373200-1504855504_thumb.png)
+
 ### Por interfaz gráfica
 ## Configurar red y hostname
 ### Por linea de comandos
