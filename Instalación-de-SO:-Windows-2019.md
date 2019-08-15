@@ -6,7 +6,7 @@
 
 ### [Versiones / Ediciones / Licencias disponibles](https://github.com/instituto-juan-xxiii/sistemas-operativos-2019/wiki/Versiones-y-Licencia-Windows-2019)
 
-### Usos típicos:
+### [Usos Típicos De Windows](https://github.com/instituto-juan-xxiii/sistemas-operativos-2019/wiki/Usos-T%C3%ADpicos-De-Windows)Usos típicos:
 En un estudio se analizó el porcentaje mundial de personas que emplean Windows sobre el resto de Ss. Os.
 Dando este estudio como resultado:
 ![Porcentaje de personas que emplean distintos Sistemas Operativos](https://i.blogs.es/b2c5c5/os/1366_2000.jpg)   
