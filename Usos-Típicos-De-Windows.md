@@ -9,7 +9,7 @@ Los usuarios emplean este S.O. para la creación a través de software de una ve
 Este empleando este S.O. puede establecer los parámetros y configuraciones de los usuarios a los que les des acceso, garantizando o denegando el acceso de un usuario a recursos compartidos o a otra máquina de la red, esto permite validar a los usuarios de una red para ser partes de la plataforma de clientes que recibirán los servicios de información.
 
 **> Crear un Servidor:**
-La gran mayoría de usuarios suelen emplear este Sistema Operativo para la creación de servidores, ya sea por Auto-realización o para conseguir empleo.
+La gran mayoría de usuarios suelen emplear este Sistema Operativo para la creación de servidores, ya sea por Auto-realización o para conseguir empleo, dado que este S.O. fué principalmente creado con esta finalidad.
 
 **> Servidor de Correo:**
 Se emplea como un medio alternativo a los medios actuales de correo, en donde mediante un servidor podes establecer una línea de comunicación.
