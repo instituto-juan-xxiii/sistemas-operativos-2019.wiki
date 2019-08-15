@@ -136,7 +136,7 @@ Continuando con las columnas, podemos ver la columna de sistema, en el cual pode
 
 ![](https://raw.githubusercontent.com/instituto-juan-xxiii/sistemas-operativos-2019/master/imagenes/Configuracion%20e%20instalacion%20de%20RedHat%20en%20Windows%20Server/INS-VB-RH-19.png)
 
-Aqui es recomendable realizar la configuración de almacenamiento personalizada, dejando el sistema operativo en una particion y los datos por otro (Y obviamente configurando las distintas particiones necesarias para que Linux funcione, como ejemplo la particion swap).
+Aquí es recomendable realizar la configuración de almacenamiento personalizada, en el cual se recomienda configurar una partición swap, una partición /boot, una partición / y una partición home.
 
 ![](https://raw.githubusercontent.com/instituto-juan-xxiii/sistemas-operativos-2019/master/imagenes/Configuracion%20e%20instalacion%20de%20RedHat%20en%20Windows%20Server/INS-VB-RH-17.png)
 
