@@ -12,11 +12,10 @@ Este empleando este S.O. puede establecer los parámetros y configuraciones de l
 La gran mayoría de usuarios suelen emplear este Sistema Operativo para la creación de servidores, ya sea por Auto-realización o para conseguir empleo, dado que este S.O. fué principalmente creado con esta finalidad.
 
 **> Servidor de Correo:**
-Se emplea como un medio alternativo a los medios actuales de correo, en donde mediante un servidor podes establecer una línea de comunicación.
+Se emplea como un medio alternativo a los medios actuales de correo, en donde mediante un servidor podes establecer una línea de comunicación. Pero el principal problema de esta funcionalidad es la inestabilidad que presenta y la facilidad en la que se pueden interceptar los mensajes que se envíen mediante este.
 
 **> Trabajar:**
 Los usuarios suelen emplear este S.O. para trabajar. Ya sea de forma remota o física existen muchos trabajos en los que se emplea este S.O., desde ser administrador de servidores en Windows, hasta Reparar e Instalar este S.O. a una o un grupo de personas que lo requieran.
-
 
 **> Aprender:**
 Los usuarios que emplean este S.O. para aprender suelen hacerlo para poder comprender su funcionamiento y así poder realizar distintos trabajos. Pero este S.O. se emplea también en algunas instituciones con la finalidad de enseñar a las personas que la compongan sobre el funcionamiento, la instalación y los usos de este Sistema Operativo.
