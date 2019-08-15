@@ -120,7 +120,7 @@ Ahora, estaremos en la capacidad de probar a fondo esta nueva edición de Window
 
 ### Por linea de comandos
 
-### Por interfaz gráfica
+### [Por interfaz gráfica](./Configuracion-de-Hostname-y-Red:-Windows-Server-2019-(GUI))
 
 ## Instalación de un servidor web IIS
 
