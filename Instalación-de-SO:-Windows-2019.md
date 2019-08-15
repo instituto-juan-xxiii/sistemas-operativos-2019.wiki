@@ -26,8 +26,7 @@
  Para la configuración de lo que lleva Fecha y Hora y Zona Horaria se debe ingresar a la consola donde se ejecuta el comando Sconfig.cmd, al pulsar Enter se despliegan una lista de opciones donde al ingresar el 9 te abrirá una ventana donde se puede modificar la Fecha y Hora, Zona Horaria y también aplicar sus cambios.
 
 ![](https://www.solvetic.com/uploads/monthly_09_2017/tutorials-9832-0-76373200-1504855504_thumb.png)
-
-### Por interfaz gráfica
+### [Por interfaz gráfica](./Establecer-la-configuración-de-hora-y-fecha-desde-la-interfaz-en-Windows-Server-2019)
 ## Configurar red y hostname
 ### Por linea de comandos
 ### Por interfaz gráfica
