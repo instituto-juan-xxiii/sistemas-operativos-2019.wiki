@@ -13,7 +13,7 @@ Un ejemplo gráfico que prueba esto sería:
 ![Porcentaje de personas que Juegan distintas clases de videojuegos](https://github.com/instituto-juan-xxiii/sistemas-operativos-2019/blob/master/imagenes/Usos%20De%20Windows/Encuesta%20Impacto%20Tecnologias.png)
 
 **> Trabajar:**
-Los usuarios suelen emplear este S.O. para trabajar. Ya sea de forma remota o física existen muchos trabajos en los que se emplea este S.O., desde 
+Los usuarios suelen emplear este S.O. para trabajar. Ya sea de forma remota o física existen muchos trabajos en los que se emplea este S.O., desde ser administrador de servidores en Windows, hasta Reparar e Instalar este S.O. a una o un grupo de personas que lo requieran.
 
 
 **> Aprender:**
