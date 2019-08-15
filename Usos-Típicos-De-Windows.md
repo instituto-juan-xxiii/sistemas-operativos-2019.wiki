@@ -3,7 +3,7 @@ En un estudio se analizó el porcentaje mundial de personas que emplean Windows 
 Dando este estudio como resultado:
 ![Porcentaje de personas que emplean distintos Sistemas Operativos](https://i.blogs.es/b2c5c5/os/1366_2000.jpg)   
 
-###Los usuarios de Windows suelen emplear este Sistema Operativo para:
+### Los usuarios de Windows suelen emplear este Sistema Operativo para:
  
 **> Jugar:** 
 Los usuarios suelen emplear este S.O. para Jugar distintas cosas, desde Shooters, Aventuras, Carreras, Rol, Deportes, Estrategia, etc. 
