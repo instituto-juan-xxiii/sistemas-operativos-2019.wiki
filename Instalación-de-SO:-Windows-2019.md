@@ -6,7 +6,9 @@
 
 ### [Versiones / Ediciones / Licencias disponibles](https://github.com/instituto-juan-xxiii/sistemas-operativos-2019/wiki/Versiones-y-Licencia-Windows-2019)
 
-### [Usos Típicos](https://github.com/instituto-juan-xxiii/sistemas-operativos-2019/wiki/Usos-T%C3%ADpicos-De-Windows)## Instalación básica paso a paso
+### [Usos Típicos](https://github.com/instituto-juan-xxiii/sistemas-operativos-2019/wiki/Usos-T%C3%ADpicos-De-Windows)
+
+## Instalación básica paso a paso
 
 ### Con interfaz gráfica
 
