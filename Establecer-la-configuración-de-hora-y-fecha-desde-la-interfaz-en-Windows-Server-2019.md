@@ -15,4 +15,4 @@ Hacer Click en el apartado `Hora e Idioma`.
 ### Paso N°4
 Aca , podemos elegir si queremos `Ajustar automaticamente la hora` activando dicha opcion o , mas bien , podemos definir el horario que nosotros queramos dirigiendonos al apartado `Establecer la Fecha y la Hora manualmente`
 ## Paso N°5 
-Decidirnos por un horario en el segundo caso y confirmar
+Decidirnos por un horario en el segundo caso y confirmar.
