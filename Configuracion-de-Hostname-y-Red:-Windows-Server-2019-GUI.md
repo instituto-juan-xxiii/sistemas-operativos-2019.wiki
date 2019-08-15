@@ -1,5 +1,6 @@
-# Windows Server 2019 GUI
-## Configuracion de Hostname con version de escritorio
+# Windows Server 2019 
+
+## Configuracion de Hostname con version de escritorio:
 
 **Para configurar el nombre del Host local, lo primero que deberemos hacer es correr el _Administrador de Servidor_ (o Server Manager)**
 **Luego, daremos click en el _Servidor local_ (Local Server) y podremos ver las configuraciones de nuestro servidor**:
@@ -17,7 +18,18 @@ Haremos click en el _Nombre del equipo_ y nos aparecerá la siguiente pestaña:*
 
 ![Description](https://www.server-world.info/en/Windows_Server_2019/initial_conf/img/14.png)
 
-En esta subpestaña, podremos editar el nombre de nuestro equipo y modificar el grupo de trabajo. 
+**En esta subpestaña, podremos editar el nombre de nuestro equipo y modificar el grupo de trabajo.**
+**Una vez efectuados los cambios,le daremos a OK. Para guardar los cambios, el servidor deberá reiniciarse:**
+
+![OK](https://www.server-world.info/en/Windows_Server_2019/initial_conf/img/16.png)
+
+**Una vez reiniciado el equipo, Si regresamos veremos que el nombre se ha cambiado correctamente:**
+
+![End](https://www.server-world.info/en/Windows_Server_2019/initial_conf/img/17.png)
+
+
+
+
 
 
 
