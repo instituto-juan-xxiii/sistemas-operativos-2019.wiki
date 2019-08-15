@@ -6,7 +6,7 @@
 Los usuarios emplean este S.O. para la simulación de un Sistema Operativo dentro de este Sistema Operativo, de forma que puedan trabajar en 2 o más Ss.Os. a la vez.
 
 **> Controlador de Dominio:**
-Este empleando este S.O. puede establecer los parámetros y configuraciones de los usuarios a los que les des acceso, garantizando o denegando el acceso de un usuario a recursos compartidos o a otra máquina de la red. 
+Este empleando este S.O. puede establecer los parámetros y configuraciones de los usuarios a los que les des acceso, garantizando o denegando el acceso de un usuario a recursos compartidos o a otra máquina de la red, esto permite validar a los usuarios de una red para ser partes de la plataforma de clientes que recibirán los servicios de información.
 
 **> Crear un Servidor:**
 La gran mayoría de usuarios suelen emplear este Sistema Operativo para la creación de servidores, ya sea por Auto-realización o para conseguir empleo.
