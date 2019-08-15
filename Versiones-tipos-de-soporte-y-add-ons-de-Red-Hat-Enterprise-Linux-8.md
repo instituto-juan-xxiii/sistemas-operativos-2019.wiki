@@ -52,4 +52,4 @@ almacenamiento compartido o un sistema de archivos en clúster.
 Extienda el período de soporte de una actualización de Red Hat Enterprise Linux por 24 meses y obtenga soporte de lanzamiento superpuesto para mayor flexibilidad.
 
 ### Para conocer información similar a la aquí mostrada,pero sobre Windows Server 2019 le recomiendo entrar a este link.
-[Ediciones Versiones y Licencias de Windows Server 2019](https://github.com/instituto-juan-xxiii/sistemas-operativos-2019/wiki/Versiones-Ediciones-y-Licencia)
+[Ediciones Versiones y Licencias de Windows Server 2019](https://github.com/instituto-juan-xxiii/sistemas-operativos-2019/wiki/Versiones-y-Licencia-Windows-2019)
