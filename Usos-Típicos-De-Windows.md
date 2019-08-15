@@ -5,8 +5,14 @@
 **> Virtualizar:**
 Los usuarios emplean este S.O. para la simulación de un Sistema Operativo dentro de este Sistema Operativo, de forma que puedan trabajar en 2 o más Ss.Os. a la vez.
 
+**> Controlador de Dominio:**
+Este empleando este S.O. puede establecer los parámetros y configuraciones de los usuarios a los que les des acceso, garantizando o denegando el acceso de un usuario a recursos compartidos o a otra máquina de la red. 
+
 **> Crear un Servidor:**
 La gran mayoría de usuarios suelen emplear este Sistema Operativo para la creación de servidores, ya sea por Auto-realización o para conseguir empleo.
+
+**> Servidor de Correo:**
+Se emplea como un medio alternativo a los medios actuales de correo, en donde mediante un servidor podes establecer una línea de comunicación.
 
 **> Trabajar:**
 Los usuarios suelen emplear este S.O. para trabajar. Ya sea de forma remota o física existen muchos trabajos en los que se emplea este S.O., desde ser administrador de servidores en Windows, hasta Reparar e Instalar este S.O. a una o un grupo de personas que lo requieran.
