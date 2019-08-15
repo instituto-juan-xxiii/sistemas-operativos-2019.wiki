@@ -171,7 +171,70 @@ El "Crear usuario" lo que hace es que crea un usuario estandart, para que cualqu
 Cuando se nos complete la isntalacion, el boton de reiniciar pasara azul. PERO ANTES de darle, hay que retirar el disco, dando en el menu de maquina y expuslandolo. Una vez hecho esto, ya le damos a reiniciar y estaremos ya en RedHat
 
 ### Instalación con interfaz gráfica
-(Completar)
+
+Una vez que le demos a inicar nos aparecera la siguiente pantalla:
+
+https://raw.githubusercontent.com/instituto-juan-xxiii/sistemas-operativos-2019/master/imagenes/Configuracion%20e%20instalacion%20de%20RedHat%20en%20Windows%20Server/INS-VB-RH-14.png
+
+Aca solo le damos a enter para que inicie y cargue el instalador, como se ve aqui:
+
+![](https://raw.githubusercontent.com/instituto-juan-xxiii/sistemas-operativos-2019/master/imagenes/Configuracion%20e%20instalacion%20de%20RedHat%20en%20Windows%20Server/INS-VB-RH-15.png)
+
+Una vez que termine de cargar los archivos que requiere, nos mostrara el instalador en si, el cual nos preguntara el idioma y dialecto/pais en la que estamos:
+
+![](https://raw.githubusercontent.com/instituto-juan-xxiii/sistemas-operativos-2019/master/imagenes/Configuracion%20e%20instalacion%20de%20RedHat%20en%20Windows%20Server/INS-VB-RH-16.png)
+
+Una vez que le demos a continuar nos aparecera las otras opciones de configuracion:
+
+![](https://raw.githubusercontent.com/instituto-juan-xxiii/sistemas-operativos-2019/master/imagenes/Configuracion%20e%20instalacion%20de%20RedHat%20en%20Windows%20Server/INS-VB-RH-17.png)
+
+Aqui vemos como se divide en forma de columnas las configuraciones, la columna de regionalización permite cambiar el teclado, el idioma y la fecha/hora, en la columna de software podemos ver la fuente de instalación (El cual generalmente no se toca ya que estamos corriendo el instalador en si desde ahi) y el menu de seleccion de software:
+
+![](https://raw.githubusercontent.com/instituto-juan-xxiii/sistemas-operativos-2019/master/imagenes/Configuracion%20e%20instalacion%20de%20RedHat%20en%20Windows%20Server/INS-VB-RH-18.png)
+
+Aqui podemos seleccionar que configuracion de entorno tenemos y que software adicional se le puede instalar a el entorno que hemos seleccionado (Este adicional nos permite a futuro configurar los servicios que el servidor va a dar). 
+
+![](https://raw.githubusercontent.com/instituto-juan-xxiii/sistemas-operativos-2019/master/imagenes/Configuracion%20e%20instalacion%20de%20RedHat%20en%20Windows%20Server/INS-VB-RH-17.png)
+
+Continuando con las columnas, podemos ver la columna de sistema, en el cual podemos ver el destino de la instalaación:
+
+![](https://raw.githubusercontent.com/instituto-juan-xxiii/sistemas-operativos-2019/master/imagenes/Configuracion%20e%20instalacion%20de%20RedHat%20en%20Windows%20Server/INS-VB-RH-19.png)
+
+Aqui es recomendable realizar la configuración de almacenamiento personalizada, dejando el sistema operativo en una particion y los datos por otro (Y obviamente configurando las distintas particiones necesarias para que Linux funcione, como ejemplo la particion swap).
+
+![](https://raw.githubusercontent.com/instituto-juan-xxiii/sistemas-operativos-2019/master/imagenes/Configuracion%20e%20instalacion%20de%20RedHat%20en%20Windows%20Server/INS-VB-RH-17.png)
+
+Siguiendo en la columna de sistema, tenemos KDUMP, el cual es un volcado de memoria que se realizaria en forma automatica en caso que el kernel falle, luego la configuracion de red (Que en este caso y de forma general en servidores de red  es por cable y las maquinas virtuales son por cable ya que se emula la conexion). La politica de seguridad: 
+
+![](https://raw.githubusercontent.com/instituto-juan-xxiii/sistemas-operativos-2019/master/imagenes/Configuracion%20e%20instalacion%20de%20RedHat%20en%20Windows%20Server/INS-VB-RH-22.png)
+
+Es la configuracion de los estandares y medidas de seguridad que se toma en el servidor, este varia segun el tipo de servidor y la informacion que se valla a almacenar en el, a mas sensible es la informacion, mas seguridad se debe tener.
+En el propocito del sistema: 
+
+![](https://raw.githubusercontent.com/instituto-juan-xxiii/sistemas-operativos-2019/master/imagenes/Configuracion%20e%20instalacion%20de%20RedHat%20en%20Windows%20Server/INS-VB-RH-23.png)
+
+Podemos seleccionar el rol que tendra el servidor, el acuerdo del servicio con RedHat (El cual es la parte paga de RedHat aunque se puede usar de forma gratuita si uno no compra el soporte) y luego el uso que se le va a dar al servidor (Esto es mas que nada por legalidades o regulaciones, el cual puede ser requerido o no dependiendo del pais y/o estado en el que uno se encuentre).
+Una vez configurado todo esto, el boton de instalacion se habilita y podemos seguir con la instalacion:
+
+![](https://raw.githubusercontent.com/instituto-juan-xxiii/sistemas-operativos-2019/master/imagenes/Configuracion%20e%20instalacion%20de%20RedHat%20en%20Windows%20Server/INS-VB-RH-24.png)
+
+![](https://raw.githubusercontent.com/instituto-juan-xxiii/sistemas-operativos-2019/master/imagenes/Configuracion%20e%20instalacion%20de%20RedHat%20en%20Windows%20Server/INS-VB-RH-25.png)
+
+Cuando se este instalando RedHat, nos pedira que configuremos un usuario y la contraseña del usuario root. El usuario root: 
+
+![](https://raw.githubusercontent.com/instituto-juan-xxiii/sistemas-operativos-2019/master/imagenes/Configuracion%20e%20instalacion%20de%20RedHat%20en%20Windows%20Server/INS-VB-RH-26.png)
+
+La confirmacion de la contraseña es necesaria ya que no nos podemos equivocar, ya que el usuario root es el unico que puede realizar cambios profundos en el kernel. No hay que confundirse con el usuario adminsitrador, el cual no tiene el mismo nivel de control en el sistema como el usuario root.
+
+![](https://raw.githubusercontent.com/instituto-juan-xxiii/sistemas-operativos-2019/master/imagenes/Configuracion%20e%20instalacion%20de%20RedHat%20en%20Windows%20Server/INS-VB-RH-27.png)
+
+El "Crear usuario" lo que hace es que crea un usuario estandar, para que cualquiera autorizado, o el primer autorizado pueda acceder al servidor, sin necesidad de pasar la contraseña root para esto.
+
+![](https://raw.githubusercontent.com/instituto-juan-xxiii/sistemas-operativos-2019/master/imagenes/Configuracion%20e%20instalacion%20de%20RedHat%20en%20Windows%20Server/INS-VB-RH-28.png)
+
+Cuando se nos complete la instalacion, el boton de reiniciar estara azul. IMPORTANTE, hay que retirar el disco antes, dando en el menu de maquina y expulsandolo. Una vez hecho esto, ya le damos a reiniciar y estaremos ya en RedHat.
+
+
 ### Instalación solo terminal
 (Completar)
 ## Particionado manual
