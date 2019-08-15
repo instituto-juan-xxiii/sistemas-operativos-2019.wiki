@@ -1,5 +1,5 @@
 ![](https://i.imgur.com/dz2XHRI.png)
-# Versiones
+# Versiones:
 ## Red Hat Enterprise Linux® Server
 Es un sistema operativo fácil de administrar y fácil de controlar que se puede implementar en sistemas físicos y también en la nube.Orquesta los recursos de hardware para todos sus requisitos informáticos básicos e incluye soporte para todas las principales plataformas de hardware y miles de aplicaciones comerciales y personalizadas.
 ## Red Hat Enterprise Linux for Virtual Datacenters
