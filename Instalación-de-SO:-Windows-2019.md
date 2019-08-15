@@ -22,7 +22,9 @@ Dando este estudio como resultado:
 
         > Trabajar: 
         Los usuarios suelen emplear este S.O. para trabajar. 
-        Ya sea de forma remota o física existen muchos trabajos en los que se emplea este S.O., desde 
+        Ya sea de forma remota o física existen muchos trabajos 
+        en los que se emplea este S.O., desde 
+123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890
 
         > Aprender:
 
