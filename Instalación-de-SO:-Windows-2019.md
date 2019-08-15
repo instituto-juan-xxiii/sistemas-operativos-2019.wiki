@@ -10,7 +10,7 @@ Dando este estudio como resultado:
 **Los usuarios de Windows suelen emplear este Sistema Operativo para:**
  
         > Jugar: 
-        Los usuarios, comúnmente, suelen emplear este sistema operativo para Jugar distintas cosas,          
+        Los usuarios suelen emplear este sistema operativo para Jugar distintas cosas,          
         desde Shooters, Aventuras, Carreras, Rol, Deportes, Estrategia, etc. 
         Un ejemplo gráfico que prueba esto sería: 
 
