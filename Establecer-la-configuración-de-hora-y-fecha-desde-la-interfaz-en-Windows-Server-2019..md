@@ -1,4 +1,4 @@
-# Establecimiento de la configuración de hora y fecha en Windows Server 2019
+# Establecer la configuración de hora y fecha en Windows Server 2019
 
 Puedes actualizar la configuración de hora, zona horaria o fecha de tu ordenador desde el Panel de control de Windows.
 
