@@ -13,18 +13,21 @@ La utilidad timedatectl se distribuye como parte del systemdadministrador del si
 
 * **Visualizacion de fecha y hora actuales**
 Para mostrar la fecha y hora actuales junto con información detallada sobre la configuración del sistema y el reloj de hardware, ejecute el timedatectlcomando sin opciones de línea de comando adicionales:
+
 ![](https://i.ibb.co/q5LJRB1/Captura.png)
 
 Esto muestra la hora local y universal, la zona horaria utilizada actualmente, el estado de la NTP configuración del Protocolo de hora de red ( ) y la información adicional relacionada con el horario de verano.
 
 * **Cambiar la hora actual**
 Para cambiar la hora actual, escriba lo siguiente en el indicador de comandos de la shell como root:
+
 ![](https://i.ibb.co/PhwGfkf/Captura.png)
 
 Reemplace HH con una hora, MM con un minuto y SS con un segundo, todo escrito en forma de dos dígitos.
 Este comando actualiza la hora del sistema y el reloj del hardware.
 * **Cambiar la fecha actual**
 Para cambiar la fecha actual, escriba lo siguiente en el símbolo del sistema como root:
+
 ![](https://i.ibb.co/d7CKsXX/Captura.png)
 
 Reemplace AAAA con un año de cuatro dígitos, MM con un mes de dos dígitos y DD con un día del mes de dos dígitos.
