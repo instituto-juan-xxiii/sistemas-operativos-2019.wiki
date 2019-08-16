@@ -9,4 +9,14 @@
 **Paso 4:** Una vez aqui nos vamos a seleccion de software
 ![](https://i.imgur.com/yOGZet1.png)
 
-**Paso 5:** 
+**Paso 5:** Aqui seleccionamos servidor web basico y luego le damos hecho
+![](URL)
+
+**Paso 6:** Aqui le damos comenzar instalacion y se continuara el proceso de instalacion normalmente
+![](https://i.imgur.com/rYOw9d5.png)
+![](https://i.imgur.com/KHhkmLv.png)
+
+**Paso 7:** Creamos el usuario para que luego se reinicie la computadora y se finalice la instalacion
+![](https://i.imgur.com/39HoUw7.png)
+![](https://i.imgur.com/c8KUAhY.png)
+![](https://i.imgur.com/sq6v7zT.png)
