@@ -10,7 +10,7 @@
 ![](https://i.imgur.com/yOGZet1.png)
 
 **Paso 5:** Aqui seleccionamos servidor web basico y luego le damos hecho
-![](URL)
+![](https://i.imgur.com/9G1qHrB.png)
 
 **Paso 6:** Aqui le damos comenzar instalacion y se continuara el proceso de instalacion normalmente
 ![](https://i.imgur.com/rYOw9d5.png)
