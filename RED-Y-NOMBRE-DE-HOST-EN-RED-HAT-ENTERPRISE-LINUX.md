@@ -16,7 +16,7 @@ Para configurar una conexión de red manualmente, haga clic en el botón Configu
 Las opciones de configuración de red más importantes a considerar durante la instalación son:
 * Marque la cajilla de verificación Conectarse automáticamente a esta red cuando esté disponible para usar la conexión cada vez que arranque el sistema. Usted puede utilizar más de una conexión automática. Esta configuración se traspasa al sistema instalado.
 ![](https://access.redhat.com/webassets/avalon/d/Red_Hat_Enterprise_Linux-7-Installation_Guide-es-ES/images/f15f8cbc2c728bcc58941459eae4b363/network-connections-general.png)
-## Figura 11.12. Funcionalidad de autoconexión de red
+## Funcionalidad de autoconexión de red
 * De forma predeterminada, el servicio DHCP de la red configura automáticamente los parámetros de IPv4. Al mismo tiempo, la configuración de IPv6 se establece en el método Automático. Esta combinación es adecuada para la mayoría de casos de instalación y por lo general no requiere ningún cambio.
 ![](https://access.redhat.com/webassets/avalon/d/Red_Hat_Enterprise_Linux-7-Installation_Guide-es-ES/images/873575e0b335aecf39ffdfaf2cdfe351/network-connections-ipv4-ipv6.png)
 ## Parámetros de protocolo IP
