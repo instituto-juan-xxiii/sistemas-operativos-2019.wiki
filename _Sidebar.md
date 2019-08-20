@@ -9,6 +9,6 @@
     * [Fecha, hora y zona horaria durante la instalación de RHEL](./Fecha,-hora-y-zona-horaria-durante-la-instalación-de-RHEL)
     * [Red y Hostname en Modo Grafico (GUI)](./Red-y-Hostname-en-Modo-Grafico-(GUI))
 
-
+* [Instalación del servidor web APACHE en redhat (GUI)](./Instalación-del-servidor-web-APACHE-en-redhat-(GUI))
 * [Versiones y Licencia Windows 2019](./Versiones-y-Licencia-Windows-2019)
   
