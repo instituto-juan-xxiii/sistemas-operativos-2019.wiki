@@ -7,7 +7,7 @@
     * [Configurar red y hostname (GUI)](./Configuracion-de-Hostname-y-Red:-Windows-Server-2019-(GUI))
   * [Instalación de Red Hat Enterprise Linux 8](./Instalación-de-SO:-Red-Hat-Enterprise-Linux-8)
     * [Fecha, hora y zona horaria durante la instalación de RHEL](./Fecha,-hora-y-zona-horaria-durante-la-instalación-de-RHEL)
-    *[Red y Hostname en Modo Grafico (GUI)](./Red-y-Hostname-en-Modo-Grafico-(GUI))
+    * [Red y Hostname en Modo Grafico (GUI)](./Red-y-Hostname-en-Modo-Grafico-(GUI))
 
 
 * [Versiones y Licencia Windows 2019](./Versiones-y-Licencia-Windows-2019)
