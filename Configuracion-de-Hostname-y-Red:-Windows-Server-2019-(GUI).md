@@ -39,7 +39,7 @@ Haremos click en el _Nombre del equipo_ y nos aparecerá la siguiente pestaña:*
 ![MenuRed](https://github.com/AgusSanchez12/sistemas-operativos-2019/blob/master/Captura%20de%20pantalla%20(1).png?raw=true)
 
 **Tras haber configurado la red, al salir se requerirá reiniciar al servidor para guardar y aplicar los cambios (Al igual que pasó con el Hostname)**
-**Para configuraciones más avanzadas, le recomendamos revisar las siguientes páginas dela wiki sobre configuración de Windows Server 2019**
+**Para configuraciones más avanzadas, le recomendamos revisar las siguientes páginas de la wiki sobre configuración de Windows Server 2019**
 
 
 
