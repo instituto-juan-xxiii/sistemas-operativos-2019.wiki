@@ -34,7 +34,7 @@ Haremos click en el _Nombre del equipo_ y nos aparecerá la siguiente pestaña:*
 
 ![Red](https://github.com/AgusSanchez12/sistemas-operativos-2019/blob/master/Captura%20de%20pantalla%20(2).png?raw=true)
 
-**Una vez dentro, podremos especificar qué tipo de conexión deseamos y nos permitirá configurarla con una pantalla similar a la siguiente: **
+**Una vez dentro, podremos especificar qué tipo de conexión deseamos y nos permitirá configurarla con una pantalla similar a la siguiente**
 
 ![MenuRed](https://github.com/AgusSanchez12/sistemas-operativos-2019/blob/master/Captura%20de%20pantalla%20(1).png?raw=true)
 
