@@ -25,4 +25,4 @@ Se que puede alarmante esta pentalla pero lo unico que nos pregunta si queremos 
 
 Aqui es cuando se completa la instalacion de VirtualBox. Si queremos iniciar el programa cuando salimos del instalador le dejamos el tilde activado, si no lo desactivado.
 
-Y ahora lo unico que queda es instalar Windows(Falta link) o Linux(Falta link) en la maquina virtual.
+Y ahora lo unico que queda es instalar [Windows](https://github.com/instituto-juan-xxiii/sistemas-operativos-2019/wiki/Instalaci%C3%B3n-de-SO:-Windows-2019) o [Linux](https://github.com/instituto-juan-xxiii/sistemas-operativos-2019/wiki/Instalaci%C3%B3n-de-SO:-Red-Hat-Enterprise-Linux-8) en la maquina virtual.
