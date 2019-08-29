@@ -32,7 +32,14 @@ Haremos click en el _Nombre del equipo_ y nos aparecerá la siguiente pestaña:*
 
 **Ahora, desde la misma página en la que estamos situados, de configuracion de host local, podremos dar click donde dice "Ethernet". De esta manera podremos acceder a la configuracion de Red**
 
-![Red](file:///C:/Users/Lab%203/Pictures/Screenshots/Captura%20de%20pantalla%20(2).png)
+![Red](https://github.com/AgusSanchez12/sistemas-operativos-2019/blob/master/Captura%20de%20pantalla%20(2).png?raw=true)
+
+**Una vez dentro, podremos especificar qué tipo de conexión deseamos y nos permitirá configurarla con una pantalla similar a la siguiente: **
+
+![MenuRed](https://github.com/AgusSanchez12/sistemas-operativos-2019/blob/master/Captura%20de%20pantalla%20(1).png?raw=true)
+
+**Tras haber configurado la red, al salir se requerirá reiniciar al servidor para guardar y aplicar los cambios (Al igual que pasó con el Hostname)**
+**Para configuraciones más avanzadas, le recomendamos revisar las siguientes páginas dela wiki sobre configuración de Windows Server 2019**
 
 
 
