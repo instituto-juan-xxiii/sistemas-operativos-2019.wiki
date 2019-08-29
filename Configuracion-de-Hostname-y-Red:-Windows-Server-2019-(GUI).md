@@ -25,7 +25,14 @@ Haremos click en el _Nombre del equipo_ y nos aparecerá la siguiente pestaña:*
 
 **Una vez reiniciado el equipo, Si regresamos veremos que el nombre se ha cambiado correctamente:**
 
-![End](https://www.server-world.info/en/Windows_Server_2019/initial_conf/img/17.png)
+![EndHost](https://www.server-world.info/en/Windows_Server_2019/initial_conf/img/17.png)
+
+
+## Configuracion de Red con versión de escritorio
+
+**Ahora, desde la misma página en la que estamos situados, de configuracion de host local, podremos dar click donde dice "Ethernet". De esta manera podremos acceder a la configuracion de Red**
+
+![Red](file:///C:/Users/Lab%203/Pictures/Screenshots/Captura%20de%20pantalla%20(2).png)
 
 
 
