@@ -1,3 +1,89 @@
+# Requisitos
+## APR y APR-Util
+Asegúrate de que tiene instalado ya en su sistema APR y APR-Util. Si no es así, o no quiere utilizar la versión que le proporciona el sistema, puede descargar la última versión de ambos APR y APR-Util de Apache APR, descomprimelo en /httpd_source_tree_root/srclib/apr y /httpd_source_tree_root/srclib/apr-util (cerciórate de que no existen directorios con números de versiones; por ejemplo, la distribución de APR debe estar en /httpd_source_tree_root/srclib/apr/) y usa el comando ./configure --con-las-opciones-incluidas-en-apr. En algunas plataformas deberás instalar la parte correspondiente a los paquetes -dev para permitir que httpd se genere contra la instalación de la copia de APR y APR-Util.
+
+## Librería Compatible de expresiones regulares de Perl (PCRE)
+Esta librería es requerida, pero ya no incluido con httpd. Descarga el código fuente de http://www.pcre.org, o instala un Port o un Paquete. Si la distrubución de su sistema no puede encontrar el escript pcre-config instalado por PCRE, seleccione utilizando el parámetro--with-pcre.En algunas plataformas, deberás instalar la correspondiente versión -dev del paquete para permitir a httpd que se genere contra la instalación de la copia del PCRE que se ha instalado.
+
+## Espacio en disco
+Compruebe que tiene disponibles al menos 50 MB de espacio libre en disco. Después de la instalación, Apache ocupa aproximadamente 10 MB. No obstante, la necesidad real de espacio en disco varía considerablemente en función de las opciones de configuración que elija y de los módulos externos que use, y como no del tamaño de la página web
+
+## Systema de compilación ANSI-C
+Compruebe que tiene instalado un compilador de ANSI-C. Se recomienda el Compilador GNU C (GCC) de la Free Software Foundation (FSF) es el recomendado. Si no tiene instalado el GCC, entonces compruebe que el compilador que va a utilizar cumple con los estándares ANSI. Además, su PATH debe contener la ubicación donde de encuentran las herramientas básicas para compilar tales como make.
+
+## Ajuste exacto del reloj del sistema
+Los elementos del protocolo HTTP están expresados según la hora del día. Por eso, si quiere puede investigar como instalar alguna utilidad para sincronizar la hora de su sistema. Para esto, normalmente, se usan los programas ntpdate o xntpd, que están basados en el protocolo "Network Time Protocol" (NTP). Consulte elsitio web de NTP para obtener más información sobre NTP y los servidores públicos de tiempo.
+
+## Perl 5[OPCIONAL]
+Para algunos de los scripts de soporte comoapxs o dbmmanage (que están escritos en Perl) es necesario el intérprete de Perl 5 (las versiones 5.003 o posteriores son suficientes). Si el escript configure no se encuentra, no podrá usar los escripts correspondientes que lo necesiten. Pero por supuesto podrás compilar y usar Apache httpd.
+
+# Descargar
+Puede descargar Apache desde la sección de descargas del sitio web de Apache el cual tiene varios mirrors. Para la mayoría de los usuarios de Apache que tienen sistemas tipo Unix, se recomienda que se descarguen y compilen el código fuente. El proceso de compilación (descrito más abajo) es fácil, y permite adaptar el servidor Apache a sus necesidades. Además, las versiones de disponibles en archivos binarios no están siempre actualizadas con las últimas modificaciones en el código fuente. Si se descarga un binario, siga las instrucciones contenidas en el archivo INSTALL.bindist incluido en la distribución
+
+Después de la descarga, es importante que verifique que el archivo descargado del servidor HTTP Apache está completo y sin modificaciones. Esto puede hacerlo comparando el archivo descargado (.tgz) con su firma PGP. Instrucciones detalladas de cómo hacer esto están disponibles en la sección de descargas junto con un ejemplo de cómo usar PGP.
+
+# Descomprimir
+Extraer el código fuente del archivo .tgz del Servidor Apache HTTP que acabada de descargar es muy fácil. Ejecute los siguientes comandos:
+```
+$ gzip -d httpd-NN.tar.gz 
+ $ tar xvf httpd-NN.tar
+```
+# Configuración de la estructura de directorios
+El siguiente paso es configurar la estructura de directorios para su plataforma y sus necesidades personales. Esto se hace usando el script configure incluido en el directorio raíz de la distribución que acaba de descargar. (Los desarrolladores que se descarguen la versión del CVS de la estructura de directorios necesitarán tener instalados autoconf y libtool, y necesitarán ejecutar buildconf antes de continuar con los siguientes pasos. Esto no es preciso para las versiones oficiales.)
+
+Para configurar la estructura de directorios a partir del código fuente usando las opciones por defecto, solo tiene que ejecutar ./configure.Para cambiar las opciones por defecto, configure acepta una serie de variables y opciones por la línea de comandos.
+
+La opción más importante es --prefix que es el directorio en el que Apache va a ser instalado después, porque Apache tiene que ser configurado para el directorio que se especifique para que funcione correctamente. Es posible lograr un mayor control del lugar donde se van a instalar los ficheros de Apache con otras opciones de configuración.
+
+Llegados a este punto, puede especificar que características o funcionalidades quiere incluir en Apache activando o desactivando modules.Apache vine con una amplia selección de módulos incluidos por defecto. Que serán compilados como . Objetos Compartidos (DSOs) Que pueden ser activados o desactivados en tiempo de ejecución. También puede elegir por compilar módulos de forma estática usando las opciones --enable-module=static.
+
+Se pueden activar otros módulos usando la opción --enable-module, where module es el nombre del módulo sin el mod_ y convirtiendo los guiones bajos que tenga en guiones normales. Del mismo modo, puede desactivar los módulos con la opción --disable-module. Tenga cuidado al utilizar esta opción, ya que configure no le avisará si el módulo que especifica no existe; simplemente ignorará esa opción.
+
+Además, a veces es necesario pasarle al script configure información adicional sobre donde esta su compilador, librerías o ficheros de cabecera. Esto se puede hacer, tanto pasando variables de entorno, como pasandole opciones a configure. Para más información, consulte el manual de configure. O use configure con la opción --help.
+
+Para que se haga una idea sobre las posibilidades que tiene, aquí tiene un ejemplo típico que configura Apache para la ruta /sw/pkg/apache con un compilador y unos flags determinados, y además, con dos módulos adicionales mod_ldap y mod_ldap para cargarlos después a través del mecanismo DSO:
+
+```
+$ CC="pgcc" CFLAGS="-O2" \
+./configure --prefix=/sw/pkg/apache \
+--enable-ldap=shared \
+--enable-lua=shared
+
+```
+
+# Build
+Ahora puede compilar las diferentes partes que forman Apache simplemente ejecutando el siguiente comando:
+
+`$make`
+
+Por favor sea paciente llegado a este punto, ya que una configuración básica lleva unos minutos para su compilación, y el tiempo puede variar mucho dependiendo de su hardware y del número de módulos que haya habilitado para la compilación.(Se recomienda añadir al make el parámetro -j3 como mínimo para que vaya más rápido)
+
+# Instalar
+Ahora es el momento de instalar el paquete en el directorio elegido en PREFIX (consulte más arriba la opción --prefix) ejecutando:
+
+`$ make install`
+
+Este paso requiere de forma típica privilegios de root, ya que el directorio de PREFIX es normalmente un directorio con restricciones de permisos escritura.
+Si lo que esta es sólo actualizando, la instalación no sobrescribirá los archivos de configuración.
+
+# Personalizar Apache
+Tras la instalación puede personalizarla, editando los archivos de configuracion en el directorio de PREFIX/conf/.
+
+`$ vi PREFIX/conf/httpd.conf`
+
+Échele un vistazo al Manual de Apache que está en PREFIX/docs/manual/ o consulta http://httpd.apache.org/docs/trunk/ para la versión más reciente de este manual y su completa referencia de las directivas de configuracion disponibles.
+
+# Comprobar que la instalación funciona
+
+Ahora puedes ejecutar tu Apache HTTP server ejecutando directamente:
+
+`$ PREFIX/bin/apachectl -k start`
+
+Ahora debe poder acceder a su primer documento bajo la URL http://localhost/. La página o documento que ve se encuentra en DocumentRoot, que por norma general casi siempre será PREFIX/htdocs/. Si quiere parar el servidor, puede hacerlo ejecutando:
+
+`$ PREFIX/bin/apachectl -k stop`
+
+
 ***
 # Configuración del Servidor Apache HTTP
 ***
