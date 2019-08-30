@@ -2,7 +2,7 @@
 
 ## Sobre el sistema operativo
 
-### Características generales
+### [Características Generales](https://github.com/instituto-juan-xxiii/sistemas-operativos-2019/wiki/Windows-Server)
 
 ### [Versiones / Ediciones / Licencias disponibles](https://github.com/instituto-juan-xxiii/sistemas-operativos-2019/wiki/Versiones-y-Licencia-Windows-2019)
 
